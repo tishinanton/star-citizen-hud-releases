@@ -1,0 +1,171 @@
+<!doctype html>
+<!--
+  Thesis: Put the working instrument beside the download, not behind a feature tour.
+  Identity: Midnight blue, active teal, amber cautions, a heading indicator and flight controls.
+  Story: Inspect the HUD, check the installer and network, then pair a tablet.
+  First viewport: The download sits left of a full landscape tablet above the orbital horizon.
+  Form: Instrument selector (7, 65c7c0a4). Four views share one fixed display.
+-->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060e19">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="Download Tablet HUD, a free, unofficial Windows companion for Star Citizen 5.0. View live instruments and use optional ship controls in your tablet browser.">
+  <title>Tablet HUD — Windows companion for Star Citizen 5.0</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+</head>
+<body id="top">
+  <a class="skip" href="#download">Skip to download</a>
+  <svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" class="symbols" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></symbol>
+    <symbol id="shield" viewBox="0 0 24 24"><path d="m12 2 8 3v6c0 6-5 9-8 11-3-2-8-5-8-11V5zM8.5 11.5l2.5 2.5 4.5-5"/></symbol>
+  </svg>
+  <header>
+    <div class="wrap masthead">
+      <a class="brand" href="#top">
+        <img src="assets/mark.svg" width="40" height="37" alt="">
+        <span>Tablet <b>HUD</b></span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="#setup">Setup</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#support">Support</a>
+        <a class="repo" href="https://github.com/tishinanton/star-citizen-hud-releases">GitHub <svg aria-hidden="true"><use href="#external"/></svg></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="hero" id="download">
+      <div class="wrap showcase">
+        <div class="intro">
+          <h1>Your cockpit,<br>on your <em>tablet.</em></h1>
+          <p>See live flight data and use ship controls in your tablet browser. A free Windows companion for <strong>Star Citizen 5.0</strong>.</p>
+          <div class="actions">
+            <a class="primary" id="installer" href="https://github.com/tishinanton/star-citizen-hud-releases/releases/latest/download/TabletHUD-Setup-x64.exe">
+              <svg aria-hidden="true"><use href="#arrow"/></svg> Download for Windows
+            </a>
+            <a class="secondary" id="notes" href="https://github.com/tishinanton/star-citizen-hud-releases/releases/latest">
+              Release notes <svg aria-hidden="true"><use href="#external"/></svg>
+            </a>
+          </div>
+          <p class="requirements">Windows 10/11 x64 <span aria-hidden="true">·</span> <a href="#verify">Unsigned installer</a></p>
+          <p class="status" role="status" id="status"></p>
+          <noscript>Check <a href="https://github.com/tishinanton/star-citizen-hud-releases/releases">GitHub Releases</a> for availability before downloading.</noscript>
+        </div>
+
+        <figure aria-label="Tablet HUD screenshots with simulated game data">
+          <a class="tablet" href="assets/flight.webp" title="Open full-size screenshot">
+            <img src="assets/flight.webp" width="1180" height="820" fetchpriority="high"
+                 alt="Flight instruments showing speed, heading, altitude and boost reserve, alongside ship controls and pilot vitals.">
+          </a>
+          <figcaption>
+            <div class="views" aria-label="Choose a screenshot" role="group">
+              <a href="assets/flight.webp" aria-current="true" data-alt="Flight instruments showing speed, heading, altitude and boost reserve, alongside ship controls and pilot vitals.">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2v19m-9-7 9-7 9 7M7.5 21l4.5-4 4.5 4"/></svg>Flight
+              </a>
+              <a href="assets/quantum.webp" data-alt="Quantum drive aligning to Seraphim Station, with spool, calibration and fuel readouts.">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M15 4.5c9-5 10-.5-1 8S-3 22 4 13"/></svg>Quantum
+              </a>
+              <a href="assets/salvage.webp" data-alt="Salvage tools with head focus, beam spacing and tractor distance controls.">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m4 7 8-5 8 5v5m0-5-8 5-8-5v5m8 0v4m-4 2 4-2 4 2v3l-4 2-4-2z"/></svg>Salvage
+              </a>
+              <a href="assets/guns.webp" data-alt="Weapon group and power status, readiness for each gun, and aiming controls.">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 1v6m0 10v6M1 12h6m10 0h6"/><circle cx="12" cy="12" r="1"/></svg>Guns
+              </a>
+            </div>
+            <span>Simulated data</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="wrap guide">
+      <section id="verify">
+        <div>
+          <h2>Before you install</h2>
+          <p>Tablet HUD installs for your Windows user account. It includes the Node.js runtime, so there’s nothing else to install. The optional vJoy driver is separate.</p>
+        </div>
+        <div>
+          <h3 class="caution"><svg aria-hidden="true"><use href="#shield"/></svg> Check the installer</h3>
+          <p>The installer is unsigned. Windows may show an unknown publisher or a SmartScreen warning. Don’t bypass warnings. If you’re unsure, don’t run it.</p>
+          <details>
+            <summary>Verify the SHA-256 checksum</summary>
+            <p>Download the installer and its <a id="checksum" href="https://github.com/tishinanton/star-citizen-hud-releases/releases/latest/download/TabletHUD-Setup-x64.exe.sha256">SHA-256 file</a> from the same stable release. In PowerShell, open the folder containing the installer and run:</p>
+            <pre><code>Get-FileHash .\TabletHUD-Setup-x64.exe -Algorithm SHA256</code></pre>
+            <p>Compare the full hash with the one in the <code>.sha256</code> file. If they differ, delete the installer. A matching hash checks file integrity, not the publisher’s identity.</p>
+          </details>
+          <h3>Use a trusted private network</h3>
+          <p>Your tablet connects to the PC over <strong>unencrypted HTTP</strong>. Pairing doesn’t encrypt the traffic. Don’t use public Wi-Fi, forward ports or expose the HUD to the internet.</p>
+        </div>
+      </section>
+
+      <section id="setup">
+        <div>
+          <h2>Connect your tablet</h2>
+          <p>Install Tablet HUD on your gaming PC. Your tablet only needs a browser and a connection to the same home network.</p>
+        </div>
+        <ol>
+          <li>
+            <h3>Enable game telemetry</h3>
+            <p>In Star Citizen, enable <strong>Game Telemetry</strong> and keep <strong>Local Services Access</strong> set to <strong>Local Only</strong>. Turn on <strong>Game Telemetry Actions</strong> only if you want controls.</p>
+          </li>
+          <li>
+            <h3>Start the HUD on your PC</h3>
+            <p>Open <strong>Tablet HUD</strong> from Start. It defaults to <strong>This PC only</strong>. For tablet access, select your trusted home network adapter. Enter the telemetry passphrase on the PC only. Keep the window open.</p>
+          </li>
+          <li>
+            <h3>Pair in your tablet browser</h3>
+            <p>Open the local URL printed in the PC window. Enter the separate <strong>eight-digit pairing code</strong> there. Never enter the passphrase or code on this download site.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section id="privacy">
+        <div>
+          <h2>Privacy &amp; local data</h2>
+          <p>Tablet HUD processes game frames in memory. It doesn’t upload telemetry to the cloud or send analytics.</p>
+        </div>
+        <div>
+          <h3>What stays on your devices</h3>
+          <p>Windows DPAPI protects the saved game passphrase for your Windows account. Preferences, controller selection and the action cache are stored locally as JSON.</p>
+          <p>Each paired browser gets a cookie. If you choose to remember it for 90 days, the PC stores a hash of its token and the expiry time, not the original token.</p>
+          <p>Upgrading or uninstalling the app keeps your local data.</p>
+          <details>
+            <summary>Revoke tablet access or forget the passphrase</summary>
+            <p>To forget one browser locally, clear its site data for the local HUD address. To revoke all remembered browsers, stop Tablet HUD with <kbd>Ctrl+C</kbd> and run this in Command Prompt while the app is installed:</p>
+            <pre><code>"%LOCALAPPDATA%\Programs\TabletHUD\Start.cmd" --forget-tablets</code></pre>
+            <p>To remove the saved game passphrase instead, run:</p>
+            <pre><code>"%LOCALAPPDATA%\Programs\TabletHUD\Start.cmd" --forget</code></pre>
+            <p>Start Tablet HUD again for a fresh code.</p>
+          </details>
+          <details>
+            <summary>Uninstall and erase local data</summary>
+            <p>Stop Tablet HUD with <kbd>Ctrl+C</kbd>. Uninstall it through <strong>Installed apps</strong> in Windows. To erase the retained HUD data, delete only <code>%LOCALAPPDATA%\StarCitizenHUD</code> and clear site data for the local HUD address in each browser.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="support">
+        <h2>Support</h2>
+        <div>
+          <p>For help or general, non-sensitive privacy and data-handling questions, use <a href="https://github.com/tishinanton/star-citizen-hud-releases/issues">GitHub Issues <svg aria-hidden="true"><use href="#external"/></svg></a>. Issues are public. Never post personal information, logs, telemetry, cookies, codes, passphrases or other credentials.</p>
+          <p>For security vulnerabilities only, <a href="https://github.com/tishinanton/star-citizen-hud-releases/security/advisories/new">send a private security report <svg aria-hidden="true"><use href="#external"/></svg></a>.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Tablet HUD is an independent, unofficial project. It is not endorsed or supported by RSI or Cloud Imperium Games.</p>
+      <a href="#top">Back to top <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V4M5 11l7-7 7 7"/></svg></a>
+    </div>
+  </footer>
+</body>
+</html>

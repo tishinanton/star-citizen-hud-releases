@@ -23,6 +23,24 @@ View live flight instruments and use optional ship controls in a tablet browser.
   eight-digit code only at the local HUD address printed by the app.
 - Upgrades and uninstall keep local data. [See how to revoke tablets or erase data](PRODUCT.md#local-data-and-removal).
 
+## Updating Tablet HUD
+
+**On 0.1.0?** Upgrade manually once. Close Tablet HUD, then
+[download and install](https://tishinanton.github.io/star-citizen-hud-releases/#download)
+version 0.1.1 or later. Your settings and tablet pairings carry over.
+
+Starting with **0.1.1**, Tablet HUD checks GitHub for a newer stable release
+at startup on your Windows PC. You can skip the update or run offline.
+There are no mid-session prompts.
+
+Tablet HUD asks for your approval on the PC before it downloads the installer
+and opens Setup. Follow the prompts to finish. The app checks the file's
+integrity, not the publisher's identity. The installer is still unsigned.
+
+GitHub sees routine network information such as your IP address during
+checks and downloads. Tablet HUD does not send game data, passwords,
+passphrases or pairing information to GitHub.
+
 ## Support and privacy
 
 Use [GitHub Issues](https://github.com/tishinanton/star-citizen-hud-releases/issues)

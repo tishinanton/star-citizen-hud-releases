@@ -30,6 +30,17 @@ status, salvage tools and weapon groups without enabling controls.
 
 The public download site and support channels never need either credential.
 
+## Update checks and downloads
+
+Starting with 0.1.1, Tablet HUD checks GitHub for a newer stable release
+when you start the app on your Windows PC. The check happens automatically.
+Downloading the update and opening interactive Setup require your confirmation
+on the PC. You can skip the update or use the HUD offline.
+
+GitHub sees routine network information such as your IP address during
+checks and downloads. Tablet HUD does not send game data, passwords,
+passphrases or pairing information to GitHub.
+
 ## Local data and removal
 
 Tablet HUD processes game frames in memory. It does not upload telemetry

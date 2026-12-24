@@ -108,7 +108,8 @@
       <section id="updates">
         <div>
           <h2>Updating Tablet HUD</h2>
-          <p><strong>On 0.1.0?</strong> You’ll need one manual upgrade. Close Tablet HUD, then <a href="#download">download and install</a> version 0.1.1 or later. Your settings and tablet pairings carry over.</p>
+          <p><strong>On 0.1.0?</strong> You’ll need one manual upgrade. Press <kbd>Ctrl+C</kbd> in the console, then <a href="#download">download and install</a> version 0.1.1 or later. Your settings and tablet pairings carry over.</p>
+          <p>Starting with <strong>v0.1.3</strong>, choose <strong>Exit</strong> in the window or tray before a manual upgrade. The <strong>X</strong> only hides the window.</p>
         </div>
         <div>
           <h3>Update checks at startup</h3>
@@ -121,7 +122,12 @@
       <section id="setup">
         <div>
           <h2>Connect your tablet</h2>
-          <p>Install Tablet HUD on your gaming PC. Your tablet only needs a browser and a connection to the same home network.</p>
+          <p>Install Tablet HUD on your gaming PC. Your tablet only needs a browser and a connection to the same trusted home network.</p>
+          <p>Starting with <strong>v0.1.3</strong>, opening <strong>Tablet HUD</strong> from the Windows Start menu brings up a desktop window instead of a console.</p>
+          <details>
+            <summary>Using an earlier version?</summary>
+            <p>Before v0.1.3, follow the console prompts to select your trusted home network adapter and enter the telemetry passphrase on the PC only. Keep the console open. Use the displayed local URL and separate eight-digit pairing code on your tablet. Press <kbd>Ctrl+C</kbd> in the console to quit.</p>
+          </details>
         </div>
         <ol>
           <li>
@@ -129,12 +135,17 @@
             <p>In Star Citizen, enable <strong>Game Telemetry</strong> and keep <strong>Local Services Access</strong> set to <strong>Local Only</strong>. Turn on <strong>Game Telemetry Actions</strong> only if you want controls.</p>
           </li>
           <li>
-            <h3>Start the HUD on your PC</h3>
-            <p>Open <strong>Tablet HUD</strong> from Start. It defaults to <strong>This PC only</strong>. For tablet access, select your trusted home network adapter. Enter the telemetry passphrase on the PC only. Keep the window open.</p>
+            <h3>Start the server on your PC</h3>
+            <p>In Tablet HUD, change <strong>Server access</strong> from <strong>This PC only</strong> to your trusted home network adapter. Enter the game’s telemetry passphrase on the PC only, or leave it blank to reuse a saved passphrase. Click <strong>Start server</strong>.</p>
           </li>
           <li>
             <h3>Pair in your tablet browser</h3>
-            <p>Open the local URL printed in the PC window. Enter the separate <strong>eight-digit pairing code</strong> there. Never enter the passphrase or code on this download site.</p>
+            <p>Scan the QR code with your tablet or use <strong>Copy link</strong> and open the link in your tablet browser. The PC generates the QR code locally. It contains only the local URL. Enter the separate <strong>eight-digit pairing code</strong> at that address, never on this download site.</p>
+          </li>
+          <li>
+            <h3>Hide the window or quit</h3>
+            <p>Click <strong>X</strong> to hide the window in the Windows tray and keep the server running. Click the tray icon or reopen Tablet HUD to restore the window.</p>
+            <p><strong>Stop server</strong> disconnects viewers. Choose <strong>Exit</strong> in the window or tray to quit the app completely.</p>
           </li>
         </ol>
       </section>
@@ -149,18 +160,18 @@
           <h3>What stays on your devices</h3>
           <p>Windows DPAPI protects the saved game passphrase for your Windows account. Preferences, controller selection and the action cache are stored locally as JSON.</p>
           <p>Each paired browser gets a cookie. If you choose to remember it for 90 days, the PC stores a hash of its token and the expiry time, not the original token.</p>
-          <p>Upgrading or uninstalling the app keeps your local data.</p>
+          <p>Upgrading or uninstalling the app keeps your local data. Before running maintenance commands or uninstalling, choose <strong>Exit</strong> in the window or tray. On versions before v0.1.3, press <kbd>Ctrl+C</kbd> in the console instead.</p>
           <details>
             <summary>Revoke tablet access or forget the passphrase</summary>
-            <p>To forget one browser locally, clear its site data for the local HUD address. To revoke all remembered browsers, stop Tablet HUD with <kbd>Ctrl+C</kbd> and run this in Command Prompt while the app is installed:</p>
+            <p>To forget one browser locally, clear its site data for the local HUD address. To revoke all remembered browsers, quit Tablet HUD completely and run this in Command Prompt while the app is installed:</p>
             <pre><code>"%LOCALAPPDATA%\Programs\TabletHUD\Start.cmd" --forget-tablets</code></pre>
             <p>To remove the saved game passphrase instead, run:</p>
             <pre><code>"%LOCALAPPDATA%\Programs\TabletHUD\Start.cmd" --forget</code></pre>
-            <p>Start Tablet HUD again for a fresh code.</p>
+            <p>Reopen Tablet HUD and start the server for a fresh code.</p>
           </details>
           <details>
             <summary>Uninstall and erase local data</summary>
-            <p>Stop Tablet HUD with <kbd>Ctrl+C</kbd>. Uninstall it through <strong>Installed apps</strong> in Windows. To erase the retained HUD data, delete only <code>%LOCALAPPDATA%\StarCitizenHUD</code> and clear site data for the local HUD address in each browser.</p>
+            <p>Quit Tablet HUD completely, then uninstall it through <strong>Installed apps</strong> in Windows. To erase the retained HUD data, delete only <code>%LOCALAPPDATA%\StarCitizenHUD</code> and clear site data for the local HUD address in each browser.</p>
           </details>
         </div>
       </section>

@@ -18,14 +18,35 @@ View live flight instruments and use optional ship controls in a tablet browser.
   the publisher.
 - The app starts in **This PC only** mode. Tablet access uses unencrypted
   HTTP. Select a trusted private home network only. Never forward ports.
-- Keep Star Citizen's **Local Services Access** set to **Local Only**.
-  Enter the game telemetry passphrase only on the PC. Use the separate
-  eight-digit code only at the local HUD address printed by the app.
 - Upgrades and uninstall keep local data. [See how to revoke tablets or erase data](PRODUCT.md#local-data-and-removal).
+
+## Connect a tablet
+
+Starting with **v0.1.3**, opening **Tablet HUD** from the Windows Start menu
+brings up a desktop window instead of a console.
+
+1. In Star Citizen, enable **Game Telemetry** and keep **Local Services Access**
+   set to **Local Only**. Enable **Game Telemetry Actions** only for controls.
+2. Under **Server access**, change **This PC only** to your trusted home network
+   adapter. Enter the game's telemetry passphrase on the PC only, or leave it
+   blank to reuse a saved passphrase. Click **Start server**.
+3. On the same trusted network, scan the QR code with your tablet or use
+   **Copy link** and open the link in the tablet browser. The locally generated
+   QR code contains only the local URL. Enter the **separate eight-digit pairing
+   code** at that address.
+
+**X** hides the window in the Windows tray and leaves the server running.
+Click the tray icon or reopen Tablet HUD to restore it. **Stop server**
+disconnects viewers. Choose **Exit** in the window or tray to quit completely
+before a manual upgrade, uninstall or maintenance command.
+
+**Before v0.1.3**, follow the console prompts and keep the console open.
+Use the displayed local URL and separate code on your tablet. Press **Ctrl+C**
+in the console to quit.
 
 ## Updating Tablet HUD
 
-**On 0.1.0?** Upgrade manually once. Close Tablet HUD, then
+**On 0.1.0?** Upgrade manually once. Press **Ctrl+C** in the console, then
 [download and install](https://tishinanton.github.io/star-citizen-hud-releases/#download)
 version 0.1.1 or later. Your settings and tablet pairings carry over.
 
